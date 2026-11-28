@@ -1,0 +1,82 @@
+ #maindiv
+            {
+                width: 900px;
+                margin: auto;
+            }
+            #header
+            {
+                background: papayawhip;
+                height: 180 px;
+            }
+            #menu
+            {
+                background: goldenrod;
+                height: 40px;
+            }
+            #content1
+            {
+                background: aqua;
+                height: 400px;
+                position: relative;
+                width:40%;
+                float:left;
+            }
+            #content2
+            {
+                background: bisque;
+                height: 400px;
+                width:60%;
+                float:right;
+                position:relative;
+            }
+            #footer
+            {
+                background: cyan;
+                height: 30px;
+            }
+            img
+            {
+                height: 120px;
+                width: 140px;
+                margin-top: 30px;
+                margin-left: 40px;
+            }
+            span
+            {
+                color: red;
+                position: absolute;
+                margin-top: 30px;
+                margin-left: 150px;
+                font-size: 40px;
+                font-weight: bold;
+                font-style: italic;
+            }
+            a
+            {
+                color: white;
+                margin-right: 40px;
+                font-size: 20px;
+                text-decoration: none;
+                font-weight: bolder;
+            }
+            p
+            {
+                font-size:16px;
+                font-style:italic;
+                margin-left:15px;
+                margin-right:10px;
+                text-align:justify;
+            }
+            #content3
+            {
+                background:pink;
+                height: 400px;
+            }
+            #content4
+            {
+                background: burlywood;
+                height: 400px;
+                position: relative;
+                width:40%;
+                float:left;
+            }
